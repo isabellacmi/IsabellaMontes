@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Isabella 👋</h1>
+<h1 align="center">Hi, I'm Isabella</h1>
 <h3 align="center">Systems Engineering Undergraduate | Technology & Problem-Solving</h3>
  
 <p align="center">
@@ -7,7 +7,7 @@
  
 ---
  
-## 💫 About Me
+## About Me
  
 I'm a Systems Engineering undergraduate interested in using technology to understand problems and build practical solutions. I enjoy exploring how software, data, and emerging technologies can address real-world needs.
  
@@ -17,7 +17,7 @@ I also believe good engineering goes beyond technical knowledge. Communication, 
  
 I'm continuously developing my skills, exploring new tools, and looking for opportunities to grow as an engineer.
  
-## 🎯 Areas of Interest
+## Areas of Interest
  
 - Software Engineering & Development
 - Databases and Data Management
@@ -26,7 +26,7 @@ I'm continuously developing my skills, exploring new tools, and looking for oppo
 - Internet of Things (IoT)
 - Software Quality Assurance
  
-## 🛠️ Tech Stack
+## Tech Stack
  
 **Programming Languages**
  
@@ -99,18 +99,18 @@ I'm continuously developing my skills, exploring new tools, and looking for oppo
 ![Notion](https://img.shields.io/badge/Notion-000000?style=flat&logo=notion&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=flat&logo=cisco&logoColor=white)
  
-## 📌 Projects
+## Projects
  
 - **SmartPark IoT** — Academic project involving IoT concepts and integration with AWS and Alexa.
 - **SIAM** — Software project involving frontend and backend development.
  
 <!-- Add repository links to each project when you are ready to feature them. -->
  
-## 📊 GitHub Statistics
+## GitHub Statistics
  
 <p align="center">
-  <img height="165" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Isabella's GitHub profile summary" />
-  <img height="165" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most used programming languages" />
+  <img src="https://img.shields.io/github/followers/isabellacmi?style=flat&logo=github&logoColor=white&color=181717" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/isabellacmi/isabellacmi?style=flat&logo=github&logoColor=white&color=181717" alt="Profile repository stars" />
 </p>
  
 <p align="center">
